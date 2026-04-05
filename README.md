@@ -1,2 +1,15 @@
-# finance-backend-api
-Finance Data Processing Backend with JWT Authentication, Role-Based Access Control, MySQL, and Secure REST APIs built using Node.js and Express.
+# Finance Backend
+
+## Setup
+1. npm install
+2. copy .env.example to .env
+3. setup mysql
+4. run schema.sql
+5. npm start
+
+## Features
+- Auth with JWT
+- Role based access
+- Validation
+- Error handling
+- Secure APIs
